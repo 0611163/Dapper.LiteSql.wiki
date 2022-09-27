@@ -1,4 +1,4 @@
-有的功能Dapper.LiteSql不支持，例如调用存储过程，可以直接使用Dapper
+有的功能Dapper.LiteSql不支持，例如调用存储过程，可以直接使用Dapper；
 使用Dapper时，可以直接new数据库连接对象，也可以从连接池获取连接对象
 
 ```C#
